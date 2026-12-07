@@ -17,8 +17,9 @@ data/
   speed_profiles_summary.csv          Final speeds per ramp, model and initial speed
   rakha_calculations_Cadengo2022.xlsx Traceable calculation workbook with embedded formulas
 code/
-  generar_figuras.py                  Generates the speed-profile figures (Fig. 8-17)
+  generar_figuras.py                  Generates the speed-profile figures (Fig. 10-19)
 figures/                              Figures produced by the script
+entry_speed_models/                   Entry-speed calculations of the revised manuscript (see its README)
 ```
 
 ## Data structure
