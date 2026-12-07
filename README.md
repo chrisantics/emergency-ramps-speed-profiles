@@ -10,17 +10,13 @@ are used as initial conditions.
 
 ## Contents
 
-```
-data/
-  speed_profiles_long.csv             Full speed profiles in long format (one row per point)
-  ramp_geometry.csv                   Geometry of the five ramps and operating speeds
-  speed_profiles_summary.csv          Final speeds per ramp, model and initial speed
-  rakha_calculations_Cadengo2022.xlsx Traceable calculation workbook with embedded formulas
-code/
-  generar_figuras.py                  Generates the speed-profile figures (Fig. 10-19)
-figures/                              Figures produced by the script
-entry_speed_models/                   Entry-speed calculations of the revised manuscript (see its README)
-```
+| Path | Content |
+|---|---|
+| `data/speed_profiles_long.csv` | Full speed profiles in long format (one row per point) |
+| `data/ramp_geometry.csv` | Geometry of the five ramps and operating speeds |
+| `data/speed_profiles_summary.csv` | Final speeds per ramp, model and initial speed |
+| `data/rakha_calculations_Cadengo2022.xlsx` | Traceable calculation workbook with embedded formulas |
+| `entry_speed_models/` | Entry-speed calculations of the revised manuscript (see its README) |
 
 ## Data structure
 
@@ -48,26 +44,7 @@ audit how each speed was obtained.
 
 ## Requirements
 
-- Python 3.9 or later
-- pandas
-- matplotlib
-
-Installation:
-
-```
-pip install -r requirements.txt
-```
-
-## Usage
-
-From the `code/` folder:
-
-```
-python generar_figuras.py
-```
-
-Figures are saved in the `figures/` folder. Each figure includes the 140 km/h
-reference line and the legend in a band below the horizontal axis.
+The script in `entry_speed_models/` requires Python 3 and NumPy (see `requirements.txt`).
 
 ## License
 
